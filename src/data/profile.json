@@ -41,7 +41,7 @@
     "heading": "Crafting mobile experiences that feel native and scale",
     "paragraphs": [
       "I'm a React Native developer with 7+ years of experience delivering scalable mobile apps across fintech, banking, health and social media.",
-      "Today I'm a Software Development Engineer II at Airtel Payments Bank, where I build key modules of the Airtel Thanks App, shape core app architecture, and lead a team building a reusable Design System and Widget Library.",
+      "Today I'm a Software Development Engineer III at Airtel Payments Bank, where I build key modules of the Airtel Thanks App, shape core app architecture, and lead a team building a reusable Design System and Widget Library.",
       "Lately I've been building AI-powered developer tools with AWS, Amazon Bedrock Agents, Strands Agents, MCP and RAG, including Picasso, a Figma-to-code tool."
     ],
     "highlights": [
@@ -52,7 +52,7 @@
     ],
     "currently": {
       "title": "Currently",
-      "text": "SDE II @ Airtel Payments Bank"
+      "text": "SDE III @ Airtel Payments Bank"
     }
   },
   "stats": [
@@ -65,11 +65,12 @@
     {
       "company": "Airtel Payments Bank Ltd",
       "location": "Gurugram",
-      "role": "Software Development Engineer II",
+      "role": "Software Development Engineer III",
       "start": "Aug 2024",
       "end": "Present",
       "current": true,
       "points": [
+        "Promoted from Software Development Engineer II to Software Development Engineer III.",
         "Developed key modules (Rewards, DBT, Plans) for the Airtel Thanks App using React Native and TypeScript.",
         "Built core app architecture with network wrappers, MMKV storage and deep linking with navigation, and adopted React Native's New Architecture with Turbo Modules.",
         "Created and led a team of 7 to build a reusable Design System and Widget Library using Storybook, published on the Nexus repository for reuse across teams.",
@@ -114,7 +115,7 @@
       "subtitle": "Figma-to-Code AI Tool",
       "category": "AI Tooling",
       "featured": true,
-      "icon": "🎨",
+      "icon": "ð¨",
       "color": "#8b5cf6",
       "description": "An AI tool that converts Figma designs into code, using RAG and Amazon Bedrock with a Strands agent.",
       "points": [
@@ -129,7 +130,7 @@
       "subtitle": "Core architecture & Design System",
       "category": "Fintech",
       "featured": true,
-      "icon": "🏦",
+      "icon": "ð¦",
       "color": "#e11d48",
       "description": "Core architecture work plus a reusable Design System and Widget Library shared across teams.",
       "points": [
@@ -145,7 +146,7 @@
       "subtitle": "Rewards, DBT & Plan Purchase",
       "category": "Fintech",
       "featured": true,
-      "icon": "🎁",
+      "icon": "ð",
       "color": "#f97316",
       "description": "Key modules of the Airtel Thanks App, including Rewards, DBT and Plan Purchase.",
       "points": [
@@ -160,7 +161,7 @@
       "subtitle": "Bilingual learning platform",
       "category": "Education",
       "featured": false,
-      "icon": "🎓",
+      "icon": "ð",
       "color": "#0ea5e9",
       "description": "An educational platform and bilingual learning initiative built on over 25 years of Access International School experience, founded and led by CEO Bruna Tadross.",
       "points": [
@@ -175,7 +176,7 @@
       "subtitle": "Social app for pickleball players",
       "category": "Social",
       "featured": false,
-      "icon": "🏓",
+      "icon": "ð",
       "color": "#22c55e",
       "description": "A social app for pickleball players to discover nearby courts, clubs and events, with player connections and real-time chat.",
       "points": [
@@ -190,7 +191,7 @@
       "subtitle": "Social platform for doctors & patients",
       "category": "Health",
       "featured": false,
-      "icon": "🩺",
+      "icon": "ð©º",
       "color": "#06b6d4",
       "description": "A social platform where doctors share medical content on specific conditions, and patients follow doctors and ask questions by direct message.",
       "points": [
@@ -248,9 +249,9 @@
     "heading": "Let's build something great together",
     "text": "Have a role, a project or an idea? My inbox is always open. I'll get back to you as soon as I can.",
     "email": "iamashudubey@gmail.com",
-    "phone": "+918299212772",
+    "phone": "",
     "showPhone": false,
-    "whatsapp": "918299212772",
+    "whatsapp": "",
     "showWhatsapp": false,
     "location": "Gurugram, India",
     "formEndpoint": ""
